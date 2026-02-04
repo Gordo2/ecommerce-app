@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">E-Commerce</string>
+    
+    <!-- Auth -->
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    
+    <!-- Products -->
+    <string name="products">Products</string>
+    <string name="search_products">Search products…</string>
+    <string name="all_categories">All Categories</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="in_stock">In Stock: %d</string>
+    
+    <!-- Cart -->
+    <string name="cart">Cart</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="delivery_fee">Delivery Fee</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="remove">Remove</string>
+    
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="select_location">Select Location on Map</string>
+    <string name="contact_phone">Contact Phone</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="mpesa">M-Pesa</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="place_order">Place Order</string>
+    
+    <!-- Orders -->
+    <string name="orders">Orders</string>
+    <string name="order_history">Order History</string>
+    <string name="order_details">Order Details</string>
+    <string name="order_status">Status: %s</string>
+    <string name="payment_status">Payment: %s</string>
+    <string name="empty_orders">No orders yet</string>
+    
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+</resources>
